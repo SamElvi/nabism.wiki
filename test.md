@@ -1,1 +1,1 @@
-[test] (./home)
+[Link to Related Page](./home)
