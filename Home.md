@@ -1,1 +1,1 @@
-[index]/index
+[Link to Related Page](./related)
